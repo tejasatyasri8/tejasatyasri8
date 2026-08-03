@@ -56,14 +56,12 @@ Implemented machine learning algorithms such as KNN and Linear Regression from s
 ## 🌱 Currently Learning
 
 - Advanced Data Structures & Algorithms
-- System Design
 - Cloud & Docker
 - AI Engineering
 
 ## 📫 Connect with Me
 
-- LinkedIn: https://linkedin.com/in/your-link
-- Email: your-email@example.com
+- Email: tejasatyasri6@gmail.com
 
 ---
 
